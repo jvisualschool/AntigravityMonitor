@@ -16,6 +16,10 @@
   <img src="https://img.shields.io/badge/License-MIT-blue" alt="MIT License" />
 </p>
 
+<p align="center">
+  <img src="Resources/screenshot.png" width="380" alt="Antigravity Monitor Popover Screenshot" />
+</p>
+
 ---
 
 ## 주요 기능
@@ -98,7 +102,8 @@ open ./AntigravityMonitor.app
 ├── Resources/
 │   ├── AppIcon.icns                  # macOS 앱 아이콘 번들 (16px~1024px)
 │   ├── AppIcon_1024.png              # 1024x1024 스쿼클 마스터 아이콘
-│   └── logo_source.png               # 원본 로고
+│   ├── logo_source.png               # 원본 로고
+│   └── screenshot.png                # README용 팝오버 스크린샷 (이메일 모자이크)
 ├── Scripts/
 │   ├── install.sh                    # 원클릭 브리지 설정 및 앱 빌드 스크립트
 │   ├── build_app.sh                  # Swift 컴파일 및 .app 번들 패키징
