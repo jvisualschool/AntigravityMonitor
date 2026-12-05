@@ -1,0 +1,25 @@
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+
+# Built macOS app bundle & debug artifacts
+AntigravityMonitor.app/
+*.app/
+*.dSYM/
+*.iconset/
+.build/
+build/
+
+# Local temporary / raw working assets
+*.tmp
+*.bak
+*.log
+antigravity-icon__full-color.png
+
+# Editor / IDE
+.vscode/
+.idea/
+*.xcworkspace/
+*.xcodeproj/xcuserdata/
